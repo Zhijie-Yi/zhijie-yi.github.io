@@ -100,17 +100,21 @@ h1, h2, h3, p { margin: 0; }
   background: #ffffff12;
 }
 .portrait-mat img { width: 100%; height: auto; border-radius: .7rem; }
-.profile-details { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); margin-top: var(--hero-padding); }
-.profile-details section { min-width: 0; padding: 0; }
-.profile-details .bio { padding-right: var(--hero-padding); }
-.profile-details h2 { margin-bottom: .8rem; font-size: clamp(1.55rem, 2.7vw, 2.1rem); }
-.bio p + p { margin-top: .78rem; }
-.bio .opening { color: var(--accent-dark); font-weight: 700; text-wrap: pretty; }
-.bio > p { max-width: 61ch; color: var(--muted); font-size: .94rem; line-height: 1.75; }
-.chinese-intro { max-width: 42rem; margin-top: 1rem; padding-left: .85rem; border-left: 2px solid var(--accent-line); color: var(--muted); font: 400 .9rem/1.85 "Noto Sans SC", "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; }
-.chinese-intro h3 { margin-bottom: .25rem; color: var(--accent); font-size: .78rem; font-weight: 700; }
-.profile-details .education-panel { padding-left: var(--hero-padding); border-left: 1px solid var(--line); }
-.education { list-style: none; margin: 0; padding: 0; }
+.profile-details {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr);
+  gap: var(--hero-padding) clamp(2rem, 5vw, 4.25rem);
+  margin-top: var(--hero-padding);
+}
+.profile-details section { min-width: 0; }
+.profile-details h2 { margin-bottom: 1.15rem; font-size: clamp(1.55rem, 2.7vw, 2.1rem); }
+.bio p { color: var(--muted); font-size: .95rem; line-height: 1.72; }
+.bio p + p { margin-top: .85rem; }
+.bio .opening { color: var(--accent); font-weight: 700; text-wrap: pretty; }
+.chinese-intro { font-family: "Noto Sans SC", "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; }
+.chinese-intro h2 { font-family: inherit; font-size: clamp(1.4rem, 2.4vw, 1.85rem); line-height: 1.27; letter-spacing: .04em; }
+.chinese-intro p { font-size: 1rem; line-height: 1.95; text-align: justify; }
+.chinese-intro p + p { margin-top: 1rem; }
 .institution-logo {
   display: flex;
   align-items: center;
@@ -124,16 +128,15 @@ h1, h2, h3, p { margin: 0; }
 }
 .institution-logo:hover { border-color: var(--accent); }
 .institution-logo img { width: 100%; height: 100%; object-fit: contain; }
-.education li { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: .55rem .8rem; padding: .65rem 0; border-top: 1px solid var(--line); }
+.education li { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: .55rem .8rem; padding: 1.15rem 0; border-top: 1px solid var(--line); }
 .education li:last-child { padding-bottom: 0; }
 .education h3 { font-size: .89rem; line-height: 1.45; }
 .education p { margin-top: .15rem; color: var(--muted); font-size: .82rem; line-height: 1.55; }
 .education-date { color: var(--accent); font-size: .74rem; font-weight: 800; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .icon-heading { display: flex; align-items: center; gap: .64rem; }
 .icon-heading svg { flex: none; width: 1.15rem; height: 1.15rem; color: var(--accent); fill: none; stroke: currentColor; stroke-width: 1.65; stroke-linecap: round; stroke-linejoin: round; }
-.profile-details .experience-panel { margin-top: var(--hero-padding); padding-top: 2rem; grid-column: 1 / -1; border-top: 1px solid var(--line); }
-.experience-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem; margin: 0; padding: 0; list-style: none; }
-.experience-list li { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: .75rem; min-width: 0; padding: 1rem; border-radius: .75rem; background: var(--paper); }
+.education, .experience-list { margin: 0; padding: 0; list-style: none; }
+.experience-list li { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: .75rem; min-width: 0; padding: .9rem 0; border-top: 1px solid var(--line); }
 .experience-list .institution-logo { width: 3.75rem; }
 .experience-list h3 { font-size: .89rem; line-height: 1.45; }
 .experience-meta { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: .22rem .8rem; margin-top: .34rem; }
@@ -159,18 +162,9 @@ h2 { font: 600 clamp(1.95rem, 3.5vw, 2.85rem)/1.12 var(--serif); letter-spacing:
 .research-item .question { margin: 1.1rem 0 .65rem; color: var(--accent); font-size: 1rem; line-height: 1.5; font-weight: 700; text-wrap: pretty; }
 .keywords { display: flex; flex-wrap: wrap; gap: .4rem; margin: auto 0 0; padding: 1rem 0 0; border-top: 1px solid var(--line); list-style: none; }
 .keywords li { padding: .2rem .55rem; border-radius: .38rem; background: var(--paper); color: var(--accent); font-size: .75rem; font-weight: 650; }
-@media (min-width: 56rem) {
-  .profile-details { grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); grid-template-rows: auto 1fr; }
-  .profile-details .bio { grid-row: span 2; border-right: 1px solid var(--line); }
-  .profile-details .education-panel { border: 0; }
-  .profile-details .experience-panel { grid-column: 2; margin-top: 2rem; padding: 0 0 0 var(--hero-padding); border: 0; }
-  .experience-list { grid-template-columns: 1fr; }
-}
-@media (min-width: 44.01rem) and (max-width: 55.99rem) {
-  .profile-details { grid-template-columns: 1fr; }
-  .profile-details .bio { padding: 0; }
-  .bio > p, .chinese-intro { max-width: none; }
-  .profile-details .education-panel { padding: 2rem 0 0; border: 0; }
+@media (max-width: 50rem) {
+  .profile-details { grid-template-columns: minmax(0, 1fr); row-gap: 2rem; }
+  .profile-details .chinese-intro { padding: 1.25rem; background: var(--paper); border-radius: .8rem; }
 }
 
 .gallery-controls { display: flex; gap: .4rem; }
@@ -290,12 +284,9 @@ h2 { font: 600 clamp(1.95rem, 3.5vw, 2.85rem)/1.12 var(--serif); letter-spacing:
   .hero-profile .portrait-mat { grid-row: 2; }
   .hero h1 span { margin-left: 0; }
   .hero-profile .button { padding-inline: .55rem; font-size: .75rem; }
-  .profile-details .bio { padding-right: 0; }
-  .profile-details .education-panel { margin-top: 1.6rem; padding: 1.6rem 0 0; }
   .affiliation { font-size: .84rem; }
   .section, .profile-details, .profile-details section { scroll-margin-top: 1rem; }
   .research-grid, .profile-details, .experience-list, .activities-grid { grid-template-columns: minmax(0, 1fr); }
-  .profile-details .education-panel { border: 0; border-top: 1px solid var(--line); }
   .paper-gallery {
     --gallery-gap: .65rem;
     grid-auto-columns: min(calc(100% - 2.25rem), 21rem);
