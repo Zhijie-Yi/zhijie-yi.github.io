@@ -66,6 +66,9 @@ h1, h2, h3, p { margin: 0; }
   mask-image: linear-gradient(100deg, transparent, black);
 }
 .hero-identity { align-self: end; }
+.motto, .fields { grid-column: 1 / -1; }
+.motto { margin-top: 1.2rem; max-width: 38ch; font: italic 500 clamp(1.25rem, 2.1vw, 1.72rem)/1.36 var(--serif); text-wrap: balance; }
+.fields { margin-top: .7rem; font-size: .8rem; color: #b7dcfa; font-weight: 600; }
 .hero-profile .eyebrow { color: #9ddaff; }
 .hero .hero-identity h1 span { color: #c4e2ff; }
 .hero-profile .affiliation span { color: #cbdced; }
@@ -101,6 +104,8 @@ h1, h2, h3, p { margin: 0; }
 .profile-details section { min-width: 0; padding: 0; }
 .profile-details .bio { padding-right: var(--hero-padding); }
 .profile-details h2 { margin-bottom: .8rem; font-size: clamp(1.55rem, 2.7vw, 2.1rem); }
+.bio p + p { margin-top: .78rem; }
+.bio .opening { color: var(--accent-dark); font-weight: 700; text-wrap: pretty; }
 .bio > p { max-width: 61ch; color: var(--muted); font-size: .94rem; line-height: 1.75; }
 .chinese-intro { max-width: 42rem; margin-top: 1rem; padding-left: .85rem; border-left: 2px solid var(--accent-line); color: var(--muted); font: 400 .9rem/1.85 "Noto Sans SC", "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; }
 .chinese-intro h3 { margin-bottom: .25rem; color: var(--accent); font-size: .78rem; font-weight: 700; }
@@ -139,10 +144,34 @@ h1, h2, h3, p { margin: 0; }
 .section, .profile-details, .profile-details section { scroll-margin-top: 5.45rem; }
 .section-heading { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 1.3rem; padding-bottom: .6rem; border-bottom: 1px solid var(--line); }
 h2 { font: 600 clamp(1.95rem, 3.5vw, 2.85rem)/1.12 var(--serif); letter-spacing: -.035em; }
-.research-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .85rem; }
-.research-item { padding: clamp(1.2rem, 2.3vw, 1.65rem); border-top: 3px solid var(--accent); border-radius: 0 0 .65rem .65rem; background: var(--paper); }
-.research-item h3 { font: 600 clamp(1.32rem, 2.3vw, 1.58rem)/1.24 var(--serif); margin: .47rem 0 .65rem; letter-spacing: -.018em; }
-.research-item > :last-child { color: var(--muted); font-size: .9rem; line-height: 1.66; }
+.research-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.15rem; }
+.research-item {
+  display: flex;
+  flex-direction: column;
+  padding: clamp(1.25rem, 2.6vw, 2rem);
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  background: linear-gradient(145deg, #f3f8fe, #fff 80%);
+}
+.research-item h3 { min-height: 2.44em; display: flex; align-items: center; gap: .85rem; font: 600 clamp(1.32rem, 2.1vw, 1.64rem)/1.22 var(--serif); letter-spacing: -.022em; text-wrap: balance; }
+.research-item svg { flex: none; width: 2.55rem; height: 2.55rem; padding: .55rem; border-radius: .7rem; background: var(--blue-tint); fill: none; stroke: var(--accent); stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.research-item p { color: var(--muted); font-size: .94rem; line-height: 1.7; margin-bottom: 1.35rem; }
+.research-item .question { margin: 1.1rem 0 .65rem; color: var(--accent); font-size: 1rem; line-height: 1.5; font-weight: 700; text-wrap: pretty; }
+.keywords { display: flex; flex-wrap: wrap; gap: .4rem; margin: auto 0 0; padding: 1rem 0 0; border-top: 1px solid var(--line); list-style: none; }
+.keywords li { padding: .2rem .55rem; border-radius: .38rem; background: var(--paper); color: var(--accent); font-size: .75rem; font-weight: 650; }
+@media (min-width: 56rem) {
+  .profile-details { grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); grid-template-rows: auto 1fr; }
+  .profile-details .bio { grid-row: span 2; border-right: 1px solid var(--line); }
+  .profile-details .education-panel { border: 0; }
+  .profile-details .experience-panel { grid-column: 2; margin-top: 2rem; padding: 0 0 0 var(--hero-padding); border: 0; }
+  .experience-list { grid-template-columns: 1fr; }
+}
+@media (min-width: 44.01rem) and (max-width: 55.99rem) {
+  .profile-details { grid-template-columns: 1fr; }
+  .profile-details .bio { padding: 0; }
+  .bio > p, .chinese-intro { max-width: none; }
+  .profile-details .education-panel { padding: 2rem 0 0; border: 0; }
+}
 
 .gallery-controls { display: flex; gap: .4rem; }
 .gallery-button { display: grid; place-items: center; min-width: 2.75rem; height: 2.75rem; padding: 0 .5rem; background: var(--surface); border: 1px solid var(--line); border-radius: .5rem; color: var(--accent); cursor: pointer; font: 700 1.15rem/1 var(--sans); }
@@ -255,6 +284,7 @@ h2 { font: 600 clamp(1.95rem, 3.5vw, 2.85rem)/1.12 var(--serif); letter-spacing:
   .portrait-mat img { border-radius: .48rem; }
   .profile-links, .hero-identity .affiliation { grid-column: 1 / -1; }
   .hero-identity { display: contents; }
+  .hero-profile .motto, .hero-profile .fields { margin: 0; }
   .hero-identity .eyebrow { grid-column: 1 / -1; font-size: .65rem; }
   .hero-identity h1 { grid-column: 1; grid-row: 2; margin: 0; }
   .hero-profile .portrait-mat { grid-row: 2; }

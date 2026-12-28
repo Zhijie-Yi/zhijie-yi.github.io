@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Source+Serif+4:opsz,wght@8..60,500..650&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/home/site.css?v=6">
+  <link rel="stylesheet" href="assets/home/site.css?v=7">
   <script src="assets/home/gallery.js" defer></script>
 </head>
 <body id="top">
@@ -41,6 +41,8 @@
           <h1 id="name">Zhijie Yi <span lang="zh-Hans">易至捷</span></h1>
           <p class="affiliation">Hong Kong University of Science and Technology (Guangzhou)<br>
             <span>Systems Hub · Human-Integrated Systems Lab</span></p>
+          <p class="motto">Understanding human complexity and how machines can make sense of it.</p>
+          <p class="fields">Human-Centered AI · Multimodal Learning · Human–Computer Interaction</p>
         </div>
         <div class="portrait-mat">
           <img src="images/zhijie-talk.jpg" alt="Zhijie Yi presenting research on driver fatigue" width="960" height="960" fetchpriority="high">
@@ -71,10 +73,18 @@
       <div class="profile-details" id="background">
         <section class="bio" id="about" aria-labelledby="about-title">
           <h2 id="about-title">About</h2>
-          <p>I study how people and intelligent vehicles interact. My work combines multimodal AI, human–computer interaction, and research on real-world driving to understand human states and behavior and inform the design of driving agents.</p>
+          <p class="opening">I am fascinated by the complexity of human beings, and by how machines can come to understand that complexity.</p>
+          <p>I am a PhD student in Intelligent Transportation at The Hong Kong University of Science and Technology (Guangzhou), affiliated with the Human-Integrated Systems Lab. My research lies at the intersection of artificial intelligence, human–computer interaction, and human factors.</p>
+          <p>My academic journey began in design, where I became interested in how people perceive, interpret, and experience the world around them. Today, I explore these questions through computational modeling, multimodal machine learning, and empirical studies of human behavior.</p>
+          <p>I am particularly interested in how intelligent systems can learn about individuals from limited observations, reason about human states and intentions under uncertainty, and adapt to the differences and changes that make each person unique. My current work spans physiological computing, personalized learning, multimodal foundation models, and intelligent agents, with transportation and autonomous mobility serving as important real-world settings for my research.</p>
+          <p>Ultimately, I hope to build intelligent systems that can better understand people, recognize the limits of their own understanding, and interact with us in more meaningful ways.</p>
           <div class="chinese-intro" lang="zh-Hans">
             <h3>中文简介</h3>
-            <p>我是香港科技大学（广州）智能交通方向博士研究生，研究方向包括多模态状态与行为建模、人类与自动驾驶车辆交互，以及面向驾驶智能体的多模态基础模型。我结合真实交通场景中的实证研究与计算建模，关注人如何理解、使用并与智能车辆交互。</p>
+            <p class="opening">我对人的复杂性有兴趣，也对机器如何理解这种复杂性有兴趣。</p>
+            <p>我是香港科技大学（广州）智能交通方向的博士研究生，就职于 Human-Integrated Systems Lab，研究领域涉及人工智能、人机交互与人因科学。</p>
+            <p>我的学术探索始于设计。那时，我对人如何感知、理解和体验周围的世界产生了浓厚的兴趣。如今，我尝试通过计算建模、多模态机器学习和人类行为的实证研究，继续探索这些问题。</p>
+            <p>我尤其关注智能系统如何从有限的观测中认识一个具体的人，如何在不确定的信息中推断人的状态与意图，以及如何适应人与人之间的差异和个体自身的动态变化。目前，我的研究涉及生理计算、个性化学习、多模态基础模型与智能体，并以智能交通和自动驾驶等真实场景作为重要的研究载体。</p>
+            <p>我希望未来的智能系统能够更好地理解人，也能够意识到自身理解的边界，从而与人建立更有意义的交互。</p>
           </div>
         </section>
         <section class="education-panel" id="education" aria-labelledby="education-title">
@@ -168,19 +178,48 @@
       </div>
       <div class="research-grid">
         <article class="research-item">
-          <p class="eyebrow">Multimodal sensing</p>
-          <h3>Human state and behavior</h3>
-          <p>Modeling driver alertness, workload, and behavior from physiological, visual, vehicle, and contextual data using machine learning and deep learning.</p>
+          <h3><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 12h4l3-8 5 16 3-8h5"/></svg>Multimodal Human Modeling</h3>
+          <p class="question">How can machines infer what people experience from what they can observe?</p>
+          <p>I investigate how physiological signals, behavioral patterns, and contextual information can be integrated to model human states and experiences. I am particularly interested in multimodal representation learning, temporal dynamics, and the relationship between observable signals and subjective experiences.</p>
+          <ul class="keywords" aria-label="Keywords">
+            <li>Physiological Computing</li>
+            <li>Multimodal Learning</li>
+            <li>Time-Series Modeling</li>
+            <li>Deep Learning</li>
+          </ul>
         </article>
         <article class="research-item">
-          <p class="eyebrow">Human–computer interaction</p>
-          <h3>People and autonomous vehicles</h3>
-          <p>Studying how drivers, passengers, and pedestrians interact with autonomous vehicles and their systems, with a focus on trust, comfort, and communication.</p>
+          <h3><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0ZM3 21a8 7 0 0 1 16 0M19 5v6m-3-3h6"/></svg>Personalization and Individual Differences</h3>
+          <p class="question">What does it take for a machine to understand a particular person?</p>
+          <p>I study how intelligent systems can learn individual preferences, perceptions, and behavioral patterns from limited feedback. My research explores few-shot personalization, generalization across contexts, and how models can distinguish stable individual differences from momentary changes within a person.</p>
+          <ul class="keywords" aria-label="Keywords">
+            <li>Personalized AI</li>
+            <li>Few-Shot Learning</li>
+            <li>Individual Differences</li>
+            <li>Generalization</li>
+          </ul>
         </article>
         <article class="research-item">
-          <p class="eyebrow">Foundation models</p>
-          <h3>Multimodal driving agents</h3>
-          <p>Exploring how LLMs and VLMs combine human driving knowledge with visual and contextual information to support perception, reasoning, and decision making.</p>
+          <h3><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 5a3 3 0 1 1-6 0 3 3 0 1 1 6 0ZM8 18a3 3 0 1 1-6 0 3 3 0 1 1 6 0Zm14 0a3 3 0 1 1-6 0 3 3 0 1 1 6 0ZM10 8l-4 7m8-7 4 7M8 18h8"/></svg>Human-Centered Foundation Models and Agents</h3>
+          <p class="question">How can AI reason about people when the available evidence is incomplete or conflicting?</p>
+          <p>I explore how large language models, vision–language models, and multimodal agents can reason about human states, intentions, and social interactions. I am interested in human world models, evidence-based reasoning, uncertainty, and how AI systems can actively seek information when their understanding is insufficient.</p>
+          <ul class="keywords" aria-label="Keywords">
+            <li>LLMs &amp; VLMs</li>
+            <li>Human World Models</li>
+            <li>AI Agents</li>
+            <li>Uncertainty-aware Reasoning</li>
+          </ul>
+        </article>
+        <article class="research-item">
+          <h3><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 3 3 21M16 3l5 18M12 4v3m0 4v3m0 4v3"/></svg>Human–AI Interaction and Intelligent Mobility</h3>
+          <p class="question">How should intelligent systems behave when they share the world with people?</p>
+          <p>I investigate how people understand, evaluate, trust, and interact with intelligent systems in real-world environments. My work examines the experiences of drivers, passengers, and pedestrians, with a focus on autonomous vehicles, human–AI collaboration, and the design of interpretable and adaptive interactions.</p>
+          <ul class="keywords" aria-label="Keywords">
+            <li>Human–AI Interaction</li>
+            <li>Autonomous Vehicles</li>
+            <li>Trust</li>
+            <li>Interaction Design</li>
+          </ul>
         </article>
       </div>
     </section>
